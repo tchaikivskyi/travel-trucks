@@ -37,12 +37,26 @@ export interface Camper {
   reviews: Review[];
 }
 
-export interface CamperItemResponse {
+export interface CampersResponse {
   items: Camper[];
   total: number;
 }
 
-export interface CampersResponse {
-  items: Camper[];
-  total: number;
+export type CamperFeature =
+  | "AC"
+  | "bathroom"
+  | "kitchen"
+  | "TV"
+  | "radio"
+  | "refrigerator"
+  | "microwave"
+  | "gas"
+  | "water";
+
+export type CamperForm = "alcove" | "fullyIntegrated" | "panelTruck";
+
+export interface CamperFilters {
+  location: string;
+  form: CamperForm | "";
+  features: CamperFeature[];
 }

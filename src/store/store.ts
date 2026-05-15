@@ -1,16 +1,11 @@
-import { create } from 'zustand'
+import { configureStore } from "@reduxjs/toolkit";
+import campersReducer from "./campers/campersSlice";
 
-type State = {
-  count: number
-}
+export const store = configureStore({
+  reducer: {
+    campers: campersReducer,
+  },
+});
 
-type Actions = {
-  increment: (qty: number) => void
-  decrement: (qty: number) => void
-}
-
-const useStore = create<State & Actions>((set) => ({
-  count: 0,
-  increment: (qty: number) => set((state) => ({ count: state.count + qty })),
-  decrement: (qty: number) => set((state) => ({ count: state.count - qty })),
-}))
+export type RootState = ReturnType<typeof store.getState>;
+export type AppDispatch = typeof store.dispatch;

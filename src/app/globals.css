@@ -1,21 +1,29 @@
 :root {
   --font-primary: var(--font-inter), sans-serif;
 
-  --color-primary: #6d7b75;
-  --color-primary-hover: #829b91;
   --color-main: #101828;
   --color-text: #475467;
   --color-muted: #6c717b;
+
+  --color-primary: #6d7b75;
+  --color-primary-hover: #829b91;
+
   --color-white: #ffffff;
   --color-bg: #f7f7f7;
   --color-input: #f2f4f7;
   --color-border: #dadde1;
   --color-accent: #ffc531;
+  --color-error: #e44848;
 
   --container-width: 1440px;
-  --container-padding: 20px;
+  --container-padding: 64px;
 
   --header-height: 72px;
+
+  --radius-sm: 10px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-round: 200px;
 
   --transition: 250ms ease;
 }
@@ -26,36 +34,11 @@
   box-sizing: border-box;
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
 body {
   margin: 0;
   font-family: var(--font-primary);
-  font-size: 16px;
-  font-weight: 400;
-  line-height: 1.5;
-
   color: var(--color-text);
   background-color: var(--color-white);
-}
-
-h1,
-h2,
-h3,
-h4,
-h5,
-h6,
-p {
-  margin: 0;
-}
-
-ul,
-ol {
-  margin: 0;
-  padding: 0;
-  list-style: none;
 }
 
 a {
@@ -65,19 +48,38 @@ a {
 
 button,
 input,
-textarea,
-select {
+textarea {
   font: inherit;
 }
 
 button {
   cursor: pointer;
   border: none;
-  background: transparent;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
 }
 
 img {
   display: block;
   max-width: 100%;
-  height: auto;
+}
+
+.page {
+  min-height: 100vh;
+}
+
+.section {
+  padding-top: 48px;
+  padding-bottom: 48px;
 }

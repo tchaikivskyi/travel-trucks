@@ -1,0 +1,137 @@
+.title {
+  margin-bottom: 8px;
+
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.33;
+  color: var(--color-main);
+}
+
+.meta {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+
+  color: var(--color-main);
+}
+
+.price {
+  margin-bottom: 28px;
+
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--color-main);
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 292px);
+  gap: 48px;
+  margin-bottom: 28px;
+}
+
+.image {
+  width: 292px;
+  height: 312px;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+}
+
+.description {
+  margin-bottom: 60px;
+  color: var(--color-text);
+}
+
+.contentGrid {
+  display: grid;
+  grid-template-columns: 1fr 448px;
+  gap: 40px;
+}
+
+.featuresBox {
+  padding: 44px 52px;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-bg);
+}
+
+.features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 100px;
+}
+
+.features li {
+  padding: 12px 18px;
+  border-radius: var(--radius-round);
+  background-color: var(--color-input);
+
+  font-weight: 500;
+  color: var(--color-main);
+}
+
+.subtitle {
+  margin-bottom: 24px;
+  padding-bottom: 24px;
+
+  border-bottom: 1px solid var(--color-border);
+
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--color-main);
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.details li {
+  display: flex;
+  justify-content: space-between;
+
+  font-weight: 500;
+  color: var(--color-main);
+}
+
+.reviews {
+  margin-top: 44px;
+  display: flex;
+  flex-direction: column;
+  gap: 44px;
+}
+
+.review {
+  display: flex;
+  gap: 16px;
+}
+
+.avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+
+  background-color: var(--color-input);
+  color: var(--color-primary);
+
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.reviewName {
+  margin-bottom: 4px;
+
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--color-main);
+}
+
+.stars {
+  margin-bottom: 16px;
+  color: var(--color-accent);
+}
